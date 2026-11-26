@@ -1,0 +1,9 @@
+pandas
+numpy
+pydicom
+opencv-python
+scikit-learn
+matplotlib
+torch
+torchvision
+kaggle
